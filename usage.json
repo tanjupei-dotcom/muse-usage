@@ -1,8 +1,8 @@
 {
-  "weekly_used_pct": 93,
-  "weekly_remaining_pct": 7,
+  "weekly_used_pct": 97,
+  "weekly_remaining_pct": 3,
   "reset_time": "2026-12-09T10:16:00+08:00",
   "additional_tokens_pct_used": 1,
   "additional_tokens_left": "1.9B",
-  "updated_at": "2026-12-07T12:53:22+08:00"
+  "updated_at": "2026-12-07T15:53:22+08:00"
 }
